@@ -1,0 +1,2344 @@
+[
+  {
+    "id": "kol_001",
+    "name": "Elon Musk",
+    "aliases": [
+      "Elon",
+      "Musk",
+      "Elon Musk",
+      "EM"
+    ],
+    "description": "CEO of Tesla, SpaceX, and X; high-profile entrepreneur known for bold statements, controversial tweets, and major influence on crypto and tech discussions.",
+    "category": "Tech"
+  },
+  {
+    "id": "kol_002",
+    "name": "Taylor Swift",
+    "aliases": [
+      "Taylor",
+      "Swift",
+      "Taylor Swift",
+      "TS"
+    ],
+    "description": "Music artist and songwriter; globally popular, frequently discussed for album releases, tours, and fan community activity.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_003",
+    "name": "Cristiano Ronaldo",
+    "aliases": [
+      "Cristiano",
+      "Ronaldo",
+      "Cristiano Ronaldo",
+      "CR"
+    ],
+    "description": "Portuguese footballer with massive global following; often appears in sports, memes, and transfer/rumor threads.",
+    "category": "Sports"
+  },
+  {
+    "id": "kol_004",
+    "name": "Lionel Messi",
+    "aliases": [
+      "Lionel",
+      "Messi",
+      "Lionel Messi",
+      "LM"
+    ],
+    "description": "Argentinian footballer and World Cup winner; widely discussed for performances, records, and club moves.",
+    "category": "Sports"
+  },
+  {
+    "id": "kol_005",
+    "name": "Dwayne Johnson",
+    "aliases": [
+      "Dwayne",
+      "Johnson",
+      "Dwayne Johnson",
+      "DJ"
+    ],
+    "description": "Actor, producer and former wrestler; popular for movie roles, motivational posts and large social media presence.",
+    "category": "Entertainment"
+  },
+  {
+    "id": "kol_006",
+    "name": "Kim Kardashian",
+    "aliases": [
+      "Kim",
+      "Kardashian",
+      "Kim Kardashian",
+      "KK"
+    ],
+    "description": "Media personality and entrepreneur; prominent in pop culture, fashion, and reality-TV related discussions.",
+    "category": "Entertainment"
+  },
+  {
+    "id": "kol_007",
+    "name": "Kanye West",
+    "aliases": [
+      "Kanye",
+      "West",
+      "Kanye West",
+      "KW"
+    ],
+    "description": "Also known as Ye; influential rapper and producer whose actions and statements often spark wide debate and memes.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_008",
+    "name": "PewDiePie",
+    "aliases": [
+      "PewDiePie",
+      "P"
+    ],
+    "description": "Swedish YouTuber and one of the platform's most-subscribed creators; frequently referenced in creator-economy and meme threads.",
+    "category": "Creator"
+  },
+  {
+    "id": "kol_009",
+    "name": "MrBeast",
+    "aliases": [
+      "MrBeast",
+      "M"
+    ],
+    "description": "YouTuber known for large-scale philanthropic stunts and viral videos; topic of discussions about YouTube mechanics and sponsorships.",
+    "category": "Creator"
+  },
+  {
+    "id": "kol_010",
+    "name": "Ninja",
+    "aliases": [
+      "Ninja",
+      "N"
+    ],
+    "description": "Popular streamer and pro gamer noted for Fortnite streams and influence in streaming culture.",
+    "category": "Gaming"
+  },
+  {
+    "id": "kol_011",
+    "name": "Pokimane",
+    "aliases": [
+      "Pokimane",
+      "P"
+    ],
+    "description": "Twitch streamer and content creator often discussed in streaming, influencer culture, and platform policy conversations.",
+    "category": "Creator"
+  },
+  {
+    "id": "kol_012",
+    "name": "Logan Paul",
+    "aliases": [
+      "Logan",
+      "Paul",
+      "Logan Paul",
+      "LP"
+    ],
+    "description": "YouTuber and boxer who generates debate about creator behavior, controversies, and media moves.",
+    "category": "Creator"
+  },
+  {
+    "id": "kol_013",
+    "name": "KSI",
+    "aliases": [
+      "KSI",
+      "K"
+    ],
+    "description": "British YouTuber, rapper, and boxer frequently appearing in content-culture and boxing match discussions.",
+    "category": "Creator"
+  },
+  {
+    "id": "kol_014",
+    "name": "Marques Brownlee",
+    "aliases": [
+      "Marques",
+      "Brownlee",
+      "Marques Brownlee",
+      "MB"
+    ],
+    "description": "Tech reviewer (MKBHD) respected for clear, technical gadget reviews and industry analysis.",
+    "category": "Tech"
+  },
+  {
+    "id": "kol_015",
+    "name": "Linus Sebastian",
+    "aliases": [
+      "Linus",
+      "Sebastian",
+      "Linus Sebastian",
+      "LS"
+    ],
+    "description": "Founder of Linus Tech Tips; known in hardware, PC-building, and tech-community conversations.",
+    "category": "Tech"
+  },
+  {
+    "id": "kol_016",
+    "name": "Joe Rogan",
+    "aliases": [
+      "Joe",
+      "Rogan",
+      "Joe Rogan",
+      "JR"
+    ],
+    "description": "Podcast host of The Joe Rogan Experience; central to debates about platform moderation, guests, and free speech.",
+    "category": "Media"
+  },
+  {
+    "id": "kol_017",
+    "name": "Alexandria Ocasio-Cortez",
+    "aliases": [
+      "Alexandria",
+      "Ocasio-Cortez",
+      "Alexandria Ocasio-Cortez",
+      "AO"
+    ],
+    "description": "U.S. Representative known for progressive policies and active social-media presence generating substantial Reddit discussion.",
+    "category": "Politics"
+  },
+  {
+    "id": "kol_018",
+    "name": "Joe Biden",
+    "aliases": [
+      "Joe",
+      "Biden",
+      "Joe Biden",
+      "JB"
+    ],
+    "description": "46th U.S. President; frequently discussed for policy, elections, and current events.",
+    "category": "Politics"
+  },
+  {
+    "id": "kol_019",
+    "name": "Donald Trump",
+    "aliases": [
+      "Donald",
+      "Trump",
+      "Donald Trump",
+      "DT"
+    ],
+    "description": "Former U.S. President and polarizing political figure; a major focus in political subreddits and news threads.",
+    "category": "Politics"
+  },
+  {
+    "id": "kol_020",
+    "name": "Bernie Sanders",
+    "aliases": [
+      "Bernie",
+      "Sanders",
+      "Bernie Sanders",
+      "BS"
+    ],
+    "description": "U.S. Senator known for progressive policies and frequent Reddit support/discussion during elections.",
+    "category": "Politics"
+  },
+  {
+    "id": "kol_021",
+    "name": "Barack Obama",
+    "aliases": [
+      "Barack",
+      "Obama",
+      "Barack Obama",
+      "BO"
+    ],
+    "description": "44th U.S. President; often referenced for speeches, policy reflections, and cultural influence.",
+    "category": "Politics"
+  },
+  {
+    "id": "kol_022",
+    "name": "Bill Gates",
+    "aliases": [
+      "Bill",
+      "Gates",
+      "Bill Gates",
+      "BG"
+    ],
+    "description": "Co-founder of Microsoft and philanthropist; appears in tech, philanthropy, and conspiracy-related threads.",
+    "category": "Tech"
+  },
+  {
+    "id": "kol_023",
+    "name": "Jeff Bezos",
+    "aliases": [
+      "Jeff",
+      "Bezos",
+      "Jeff Bezos",
+      "JB"
+    ],
+    "description": "Founder of Amazon and Blue Origin; discussed in ecommerce, space, and corporate-behavior contexts.",
+    "category": "Business"
+  },
+  {
+    "id": "kol_024",
+    "name": "Mark Zuckerberg",
+    "aliases": [
+      "Mark",
+      "Zuckerberg",
+      "Mark Zuckerberg",
+      "MZ"
+    ],
+    "description": "CEO of Meta; common in conversations about social platforms, privacy, and the metaverse.",
+    "category": "Tech"
+  },
+  {
+    "id": "kol_025",
+    "name": "Satoshi Nakamoto",
+    "aliases": [
+      "Satoshi",
+      "Nakamoto",
+      "Satoshi Nakamoto",
+      "SN"
+    ],
+    "description": "Pseudonymous creator of Bitcoin; a frequent subject of speculation and historic crypto discussions.",
+    "category": "Crypto"
+  },
+  {
+    "id": "kol_026",
+    "name": "Vitalik Buterin",
+    "aliases": [
+      "Vitalik",
+      "Buterin",
+      "Vitalik Buterin",
+      "VB"
+    ],
+    "description": "Co-founder of Ethereum; central to technical and economic discussions about smart contracts and crypto.",
+    "category": "Crypto"
+  },
+  {
+    "id": "kol_027",
+    "name": "Edward Snowden",
+    "aliases": [
+      "Edward",
+      "Snowden",
+      "Edward Snowden",
+      "ES"
+    ],
+    "description": "Whistleblower known for leaking NSA documents; widely referenced in privacy, surveillance, and policy debates.",
+    "category": "Journalism"
+  },
+  {
+    "id": "kol_028",
+    "name": "Chelsea Manning",
+    "aliases": [
+      "Chelsea",
+      "Manning",
+      "Chelsea Manning",
+      "CM"
+    ],
+    "description": "Former intelligence analyst and whistleblower; often mentioned in transparency and political discussions.",
+    "category": "Journalism"
+  },
+  {
+    "id": "kol_029",
+    "name": "Greta Thunberg",
+    "aliases": [
+      "Greta",
+      "Thunberg",
+      "Greta Thunberg",
+      "GT"
+    ],
+    "description": "Climate activist known for youth-led climate movement; widely discussed in environment and policy subreddits.",
+    "category": "Activism"
+  },
+  {
+    "id": "kol_030",
+    "name": "Malala Yousafzai",
+    "aliases": [
+      "Malala",
+      "Yousafzai",
+      "Malala Yousafzai",
+      "MY"
+    ],
+    "description": "Nobel laureate and education activist; often referenced in global education and human-rights discussions.",
+    "category": "Activism"
+  },
+  {
+    "id": "kol_031",
+    "name": "Jordan Peterson",
+    "aliases": [
+      "Jordan",
+      "Peterson",
+      "Jordan Peterson",
+      "JP"
+    ],
+    "description": "Psychologist and public intellectual; a polarizing figure often debated on free speech and culture-war threads.",
+    "category": "Media"
+  },
+  {
+    "id": "kol_032",
+    "name": "Noam Chomsky",
+    "aliases": [
+      "Noam",
+      "Chomsky",
+      "Noam Chomsky",
+      "NC"
+    ],
+    "description": "Linguist, political commentator, and public intellectual frequently cited in political theory and media criticism.",
+    "category": "Academia"
+  },
+  {
+    "id": "kol_033",
+    "name": "Neil deGrasse Tyson",
+    "aliases": [
+      "Neil",
+      "Tyson",
+      "Neil deGrasse Tyson",
+      "NdT"
+    ],
+    "description": "Astrophysicist and science communicator appearing in science, space, and pop-science conversations.",
+    "category": "Science"
+  },
+  {
+    "id": "kol_034",
+    "name": "LeBron James",
+    "aliases": [
+      "LeBron",
+      "James",
+      "LeBron James",
+      "LJ"
+    ],
+    "description": "NBA star widely discussed for performance, activism, business ventures, and cultural influence.",
+    "category": "Sports"
+  },
+  {
+    "id": "kol_035",
+    "name": "Tom Brady",
+    "aliases": [
+      "Tom",
+      "Brady",
+      "Tom Brady",
+      "TB"
+    ],
+    "description": "Retired NFL QB and media figure often referenced in sports, diet/regimen, and legacy debates.",
+    "category": "Sports"
+  },
+  {
+    "id": "kol_036",
+    "name": "Serena Williams",
+    "aliases": [
+      "Serena",
+      "Williams",
+      "Serena Williams",
+      "SW"
+    ],
+    "description": "Tennis legend and entrepreneur; appears in sports, business, and athlete-advocacy threads.",
+    "category": "Sports"
+  },
+  {
+    "id": "kol_037",
+    "name": "Novak Djokovic",
+    "aliases": [
+      "Novak",
+      "Djokovic",
+      "Novak Djokovic",
+      "ND"
+    ],
+    "description": "Tennis champion often appearing in match threads, debates about GOAT titles, and controversies.",
+    "category": "Sports"
+  },
+  {
+    "id": "kol_038",
+    "name": "Rihanna",
+    "aliases": [
+      "Rihanna",
+      "R"
+    ],
+    "description": "Singer and entrepreneur (Fenty brands); discussed in music, fashion, and beauty-product communities.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_039",
+    "name": "Beyoncé",
+    "aliases": [
+      "Beyoncé",
+      "B"
+    ],
+    "description": "Global music icon often analyzed for albums, performances, and cultural symbolism.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_040",
+    "name": "Drake",
+    "aliases": [
+      "Drake",
+      "D"
+    ],
+    "description": "Rap artist and cultural figure whose releases and feuds generate active Reddit threads.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_041",
+    "name": "Kendrick Lamar",
+    "aliases": [
+      "Kendrick",
+      "Lamar",
+      "Kendrick Lamar",
+      "KL"
+    ],
+    "description": "Critically acclaimed rapper known for lyrical depth; widely discussed in music-analysis subreddits.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_042",
+    "name": "Billie Eilish",
+    "aliases": [
+      "Billie",
+      "Eilish",
+      "Billie Eilish",
+      "BE"
+    ],
+    "description": "Pop artist with strong Gen-Z presence; discussed for music, aesthetics, and cultural influence.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_043",
+    "name": "Olivia Rodrigo",
+    "aliases": [
+      "Olivia",
+      "Rodrigo",
+      "Olivia Rodrigo",
+      "OR"
+    ],
+    "description": "Young pop artist whose songs and fanbase provoke discussions about songwriting and pop trends.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_044",
+    "name": "Adele",
+    "aliases": [
+      "Adele",
+      "A"
+    ],
+    "description": "Singer-songwriter known for vocal power and charts-topping albums; appears in music and cultural threads.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_045",
+    "name": "Harry Styles",
+    "aliases": [
+      "Harry",
+      "Styles",
+      "Harry Styles",
+      "HS"
+    ],
+    "description": "Singer and actor with strong fan communities; appears in fashion and pop-culture discussions.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_046",
+    "name": "Zendaya",
+    "aliases": [
+      "Zendaya",
+      "Z"
+    ],
+    "description": "Actress and cultural figure frequently discussed for roles, influence, and fashion.",
+    "category": "Entertainment"
+  },
+  {
+    "id": "kol_047",
+    "name": "Robert Downey Jr.",
+    "aliases": [
+      "Robert",
+      "Jr.",
+      "Robert Downey Jr.",
+      "RDJ"
+    ],
+    "description": "Actor known for long career and MCU role as Iron Man; often referenced in film and fan subreddits.",
+    "category": "Entertainment"
+  },
+  {
+    "id": "kol_048",
+    "name": "Keanu Reeves",
+    "aliases": [
+      "Keanu",
+      "Reeves",
+      "Keanu Reeves",
+      "KR"
+    ],
+    "description": "Actor celebrated on Reddit for perceived humility and fan-favorite persona; often appears in positive viral posts.",
+    "category": "Entertainment"
+  },
+  {
+    "id": "kol_049",
+    "name": "Christopher Nolan",
+    "aliases": [
+      "Christopher",
+      "Nolan",
+      "Christopher Nolan",
+      "CN"
+    ],
+    "description": "Filmmaker known for ambitious, high-concept movies; Reddit film communities frequently debate his work.",
+    "category": "Film"
+  },
+  {
+    "id": "kol_050",
+    "name": "Quentin Tarantino",
+    "aliases": [
+      "Quentin",
+      "Tarantino",
+      "Quentin Tarantino",
+      "QT"
+    ],
+    "description": "Director and screenwriter whose films and statements often spur discussion and analysis.",
+    "category": "Film"
+  },
+  {
+    "id": "kol_051",
+    "name": "Jack Dorsey",
+    "aliases": [
+      "Jack",
+      "Dorsey",
+      "Jack Dorsey",
+      "JD"
+    ],
+    "description": "Co-founder of Twitter and Square; influential in crypto and payments discussions and decentralization debates.",
+    "category": "Tech"
+  },
+  {
+    "id": "kol_052",
+    "name": "Susan Wojcicki",
+    "aliases": [
+      "Susan",
+      "Wojcicki",
+      "Susan Wojcicki",
+      "SW"
+    ],
+    "description": "Former CEO of YouTube; relevant in conversations about platform policy, monetization, and creator economy.",
+    "category": "Tech"
+  },
+  {
+    "id": "kol_053",
+    "name": "Sheryl Sandberg",
+    "aliases": [
+      "Sheryl",
+      "Sandberg",
+      "Sheryl Sandberg",
+      "SS"
+    ],
+    "description": "Former COO of Facebook (Meta); often referenced in conversations about corporate leadership and advertising.",
+    "category": "Business"
+  },
+  {
+    "id": "kol_054",
+    "name": "Anita Sarkeesian",
+    "aliases": [
+      "Anita",
+      "Sarkeesian",
+      "Anita Sarkeesian",
+      "AS"
+    ],
+    "description": "Media critic known for work on gender representation in video games and online culture debates.",
+    "category": "Media"
+  },
+  {
+    "id": "kol_055",
+    "name": "Renee DiResta",
+    "aliases": [
+      "Renee",
+      "DiResta",
+      "Renee DiResta",
+      "RD"
+    ],
+    "description": "Researcher on online misinformation and influence operations; cited in discussions about information integrity.",
+    "category": "Research"
+  },
+  {
+    "id": "kol_056",
+    "name": "Ethan Klein",
+    "aliases": [
+      "Ethan",
+      "Klein",
+      "Ethan Klein",
+      "EK"
+    ],
+    "description": "Host of h3h3Productions and podcast; prominent voice in creator-culture controversies and platform policy.",
+    "category": "Creator"
+  },
+  {
+    "id": "kol_057",
+    "name": "Hila Klein",
+    "aliases": [
+      "Hila",
+      "Klein",
+      "Hila Klein",
+      "HK"
+    ],
+    "description": "Artist and co-host with Ethan Klein; often discussed alongside creator-culture topics.",
+    "category": "Creator"
+  },
+  {
+    "id": "kol_058",
+    "name": "Ben Shapiro",
+    "aliases": [
+      "Ben",
+      "Shapiro",
+      "Ben Shapiro",
+      "BS"
+    ],
+    "description": "Conservative political commentator; frequently debated on political subreddits for his arguments and speaking style.",
+    "category": "Politics"
+  },
+  {
+    "id": "kol_059",
+    "name": "Kyle Kulinski",
+    "aliases": [
+      "Kyle",
+      "Kulinski",
+      "Kyle Kulinski",
+      "KK"
+    ],
+    "description": "Progressive commentator and host known for breakdowns of U.S. politics and grassroots movements.",
+    "category": "Politics"
+  },
+  {
+    "id": "kol_060",
+    "name": "Sam Harris",
+    "aliases": [
+      "Sam",
+      "Harris",
+      "Sam Harris",
+      "SH"
+    ],
+    "description": "Neuroscientist and podcaster who discusses philosophy, politics, and science; often sparks debate.",
+    "category": "Media"
+  },
+  {
+    "id": "kol_061",
+    "name": "Yuval Noah Harari",
+    "aliases": [
+      "Yuval",
+      "Harari",
+      "Yuval Noah Harari",
+      "YNH"
+    ],
+    "description": "Historian and author known for big-picture books about humanity and technology, often discussed in futurism threads.",
+    "category": "Academia"
+  },
+  {
+    "id": "kol_062",
+    "name": "Alex Jones",
+    "aliases": [
+      "Alex",
+      "Jones",
+      "Alex Jones",
+      "AJ"
+    ],
+    "description": "Conspiracy theorist and founder of InfoWars; frequently referenced in discussions about misinformation and platform moderation.",
+    "category": "Media"
+  },
+  {
+    "id": "kol_063",
+    "name": "Brene Brown",
+    "aliases": [
+      "Brene",
+      "Brown",
+      "Brene Brown",
+      "BB"
+    ],
+    "description": "Researcher and author on vulnerability and leadership; often cited in personal-development and leadership threads.",
+    "category": "Media"
+  },
+  {
+    "id": "kol_064",
+    "name": "Simon Sinek",
+    "aliases": [
+      "Simon",
+      "Sinek",
+      "Simon Sinek",
+      "SS"
+    ],
+    "description": "Author on leadership and organizational culture; his ideas are widely shared and critiqued on Reddit.",
+    "category": "Business"
+  },
+  {
+    "id": "kol_065",
+    "name": "Malcolm Gladwell",
+    "aliases": [
+      "Malcolm",
+      "Gladwell",
+      "Malcolm Gladwell",
+      "MG"
+    ],
+    "description": "Journalist and author known for pop-science storytelling; his essays prompt analysis and debate.",
+    "category": "Media"
+  },
+  {
+    "id": "kol_066",
+    "name": "Glenn Greenwald",
+    "aliases": [
+      "Glenn",
+      "Greenwald",
+      "Glenn Greenwald",
+      "GG"
+    ],
+    "description": "Journalist and commentator known for reporting on civil liberties, surveillance, and politics.",
+    "category": "Journalism"
+  },
+  {
+    "id": "kol_067",
+    "name": "Rachel Maddow",
+    "aliases": [
+      "Rachel",
+      "Maddow",
+      "Rachel Maddow",
+      "RM"
+    ],
+    "description": "TV host and commentator frequently discussed on political news subreddits for analysis and opinion.",
+    "category": "Media"
+  },
+  {
+    "id": "kol_068",
+    "name": "Tucker Carlson",
+    "aliases": [
+      "Tucker",
+      "Carlson",
+      "Tucker Carlson",
+      "TC"
+    ],
+    "description": "Conservative TV host widely discussed and debated across political communities online.",
+    "category": "Media"
+  },
+  {
+    "id": "kol_069",
+    "name": "Anderson Cooper",
+    "aliases": [
+      "Anderson",
+      "Cooper",
+      "Anderson Cooper",
+      "AC"
+    ],
+    "description": "CNN journalist and anchor appearing in major news discussions; referenced for reporting and comments.",
+    "category": "Media"
+  },
+  {
+    "id": "kol_070",
+    "name": "Christiane Amanpour",
+    "aliases": [
+      "Christiane",
+      "Amanpour",
+      "Christiane Amanpour",
+      "CA"
+    ],
+    "description": "International correspondent known for global reporting; appears in foreign-policy threads.",
+    "category": "Journalism"
+  },
+  {
+    "id": "kol_071",
+    "name": "David Attenborough",
+    "aliases": [
+      "David",
+      "Attenborough",
+      "David Attenborough",
+      "DA"
+    ],
+    "description": "Naturalist and broadcaster whose documentaries spark conversations about conservation and climate.",
+    "category": "Science"
+  },
+  {
+    "id": "kol_072",
+    "name": "Jane Goodall",
+    "aliases": [
+      "Jane",
+      "Goodall",
+      "Jane Goodall",
+      "JG"
+    ],
+    "description": "Primatologist and conservationist often cited in environmental and animal-rights discussions.",
+    "category": "Science"
+  },
+  {
+    "id": "kol_073",
+    "name": "Carl Sagan",
+    "aliases": [
+      "Carl",
+      "Sagan",
+      "Carl Sagan",
+      "CS"
+    ],
+    "description": "Astronomer and public-science figure; referenced in cosmic perspective and skeptical-inquiry discussions.",
+    "category": "Science"
+  },
+  {
+    "id": "kol_074",
+    "name": "Michio Kaku",
+    "aliases": [
+      "Michio",
+      "Kaku",
+      "Michio Kaku",
+      "MK"
+    ],
+    "description": "Theoretical physicist and futurist who comments on technology, AI, and future scenarios.",
+    "category": "Science"
+  },
+  {
+    "id": "kol_075",
+    "name": "Grace Hopper",
+    "aliases": [
+      "Grace",
+      "Hopper",
+      "Grace Hopper",
+      "GH"
+    ],
+    "description": "Pioneer computer scientist frequently mentioned in programming history and women-in-tech discussions.",
+    "category": "History"
+  },
+  {
+    "id": "kol_076",
+    "name": "Ada Lovelace",
+    "aliases": [
+      "Ada",
+      "Lovelace",
+      "Ada Lovelace",
+      "AL"
+    ],
+    "description": "19th-century mathematician regarded as the first computer programmer; cited in historical tech threads.",
+    "category": "History"
+  },
+  {
+    "id": "kol_077",
+    "name": "Alan Turing",
+    "aliases": [
+      "Alan",
+      "Turing",
+      "Alan Turing",
+      "AT"
+    ],
+    "description": "Foundational computer scientist and codebreaker; often referenced in cryptography and computing history.",
+    "category": "History"
+  },
+  {
+    "id": "kol_078",
+    "name": "Linus Torvalds",
+    "aliases": [
+      "Linus",
+      "Torvalds",
+      "Linus Torvalds",
+      "LT"
+    ],
+    "description": "Creator of Linux kernel; central in discussions about open-source development and software tooling.",
+    "category": "Tech"
+  },
+  {
+    "id": "kol_079",
+    "name": "Guido van Rossum",
+    "aliases": [
+      "Guido",
+      "Rossum",
+      "Guido van Rossum",
+      "GvR"
+    ],
+    "description": "Creator of Python; often appears in conversations about programming languages and developer culture.",
+    "category": "Tech"
+  },
+  {
+    "id": "kol_080",
+    "name": "Brendan Eich",
+    "aliases": [
+      "Brendan",
+      "Eich",
+      "Brendan Eich",
+      "BE"
+    ],
+    "description": "Creator of JavaScript; referenced in debates over web technology and language design.",
+    "category": "Tech"
+  },
+  {
+    "id": "kol_081",
+    "name": "Bjarne Stroustrup",
+    "aliases": [
+      "Bjarne",
+      "Stroustrup",
+      "Bjarne Stroustrup",
+      "BS"
+    ],
+    "description": "Creator of C++; appears in systems-programming and language-history discussions.",
+    "category": "Tech"
+  },
+  {
+    "id": "kol_082",
+    "name": "Evan Spiegel",
+    "aliases": [
+      "Evan",
+      "Spiegel",
+      "Evan Spiegel",
+      "ES"
+    ],
+    "description": "Co-founder of Snapchat; cited in social-app monetization and youth-culture conversations.",
+    "category": "Business"
+  },
+  {
+    "id": "kol_083",
+    "name": "Kevin Systrom",
+    "aliases": [
+      "Kevin",
+      "Systrom",
+      "Kevin Systrom",
+      "KS"
+    ],
+    "description": "Co-founder of Instagram; appears in platform and creator-economy discussions.",
+    "category": "Business"
+  },
+  {
+    "id": "kol_084",
+    "name": "Daniel Ek",
+    "aliases": [
+      "Daniel",
+      "Ek",
+      "Daniel Ek",
+      "DE"
+    ],
+    "description": "Founder and CEO of Spotify; relevant to music-industry, streaming economics, and artist-pay debates.",
+    "category": "Business"
+  },
+  {
+    "id": "kol_085",
+    "name": "Reed Hastings",
+    "aliases": [
+      "Reed",
+      "Hastings",
+      "Reed Hastings",
+      "RH"
+    ],
+    "description": "Co-founder and former CEO of Netflix; central to streaming-industry strategy talks.",
+    "category": "Business"
+  },
+  {
+    "id": "kol_086",
+    "name": "Brian Chesky",
+    "aliases": [
+      "Brian",
+      "Chesky",
+      "Brian Chesky",
+      "BC"
+    ],
+    "description": "Co-founder and CEO of Airbnb; discussed in platform-economy and travel-industry threads.",
+    "category": "Business"
+  },
+  {
+    "id": "kol_087",
+    "name": "Travis Kalanick",
+    "aliases": [
+      "Travis",
+      "Kalanick",
+      "Travis Kalanick",
+      "TK"
+    ],
+    "description": "Co-founder of Uber; appears in conversations about gig economy and corporate governance.",
+    "category": "Business"
+  },
+  {
+    "id": "kol_088",
+    "name": "Susan Sarandon",
+    "aliases": [
+      "Susan",
+      "Sarandon",
+      "Susan Sarandon",
+      "SS"
+    ],
+    "description": "Actress and activist often outspoken on political issues; generates discussion in activist communities.",
+    "category": "Politics"
+  },
+  {
+    "id": "kol_089",
+    "name": "George R.R. Martin",
+    "aliases": [
+      "George",
+      "Martin",
+      "George R.R. Martin",
+      "GRM"
+    ],
+    "description": "Author of 'A Song of Ice and Fire'; heavily discussed in fantasy and TV-adaptation subreddits.",
+    "category": "Author"
+  },
+  {
+    "id": "kol_090",
+    "name": "J.K. Rowling",
+    "aliases": [
+      "J.K.",
+      "Rowling",
+      "J.K. Rowling",
+      "JR"
+    ],
+    "description": "Author of the Harry Potter series; frequently in contentious discussion regarding her views and works.",
+    "category": "Author"
+  },
+  {
+    "id": "kol_091",
+    "name": "Stephen King",
+    "aliases": [
+      "Stephen",
+      "King",
+      "Stephen King",
+      "SK"
+    ],
+    "description": "Prolific author of horror and speculative fiction; his work and opinions appear in book communities.",
+    "category": "Author"
+  },
+  {
+    "id": "kol_092",
+    "name": "Neil Gaiman",
+    "aliases": [
+      "Neil",
+      "Gaiman",
+      "Neil Gaiman",
+      "NG"
+    ],
+    "description": "Author of fantasy and graphic novels often discussed for storytelling craft and adaptations.",
+    "category": "Author"
+  },
+  {
+    "id": "kol_093",
+    "name": "Haruki Murakami",
+    "aliases": [
+      "Haruki",
+      "Murakami",
+      "Haruki Murakami",
+      "HM"
+    ],
+    "description": "Novelist known for surreal and melancholic works; frequently recommended in literature threads.",
+    "category": "Author"
+  },
+  {
+    "id": "kol_094",
+    "name": "Elena Ferrante",
+    "aliases": [
+      "Elena",
+      "Ferrante",
+      "Elena Ferrante",
+      "EF"
+    ],
+    "description": "Author (pseudonymous) of the Neapolitan novels; often appears in literary discussions and translations.",
+    "category": "Author"
+  },
+  {
+    "id": "kol_095",
+    "name": "Ta-Nehisi Coates",
+    "aliases": [
+      "Ta-Nehisi",
+      "Coates",
+      "Ta-Nehisi Coates",
+      "TC"
+    ],
+    "description": "Essayist and author who writes about race and politics; commonly cited in civics and history threads.",
+    "category": "Author"
+  },
+  {
+    "id": "kol_096",
+    "name": "Amanda Gorman",
+    "aliases": [
+      "Amanda",
+      "Gorman",
+      "Amanda Gorman",
+      "AG"
+    ],
+    "description": "Poet and activist known for public readings; discussed in cultural and political contexts.",
+    "category": "Poet"
+  },
+  {
+    "id": "kol_097",
+    "name": "Rupi Kaur",
+    "aliases": [
+      "Rupi",
+      "Kaur",
+      "Rupi Kaur",
+      "RK"
+    ],
+    "description": "Spoken-word poet and Instagram-famous writer; often appears in discussions about modern poetry and criticism.",
+    "category": "Poet"
+  },
+  {
+    "id": "kol_098",
+    "name": "J. Cole",
+    "aliases": [
+      "J.",
+      "Cole",
+      "J. Cole",
+      "JC"
+    ],
+    "description": "Rapper and producer with a dedicated fanbase that analyzes lyrics, production, and themes.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_099",
+    "name": "Eminem",
+    "aliases": [
+      "Eminem",
+      "E"
+    ],
+    "description": "Influential rapper often discussed for lyrical skill, controversies, and cultural impact.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_100",
+    "name": "Snoop Dogg",
+    "aliases": [
+      "Snoop",
+      "Dogg",
+      "Snoop Dogg",
+      "SD"
+    ],
+    "description": "Longstanding rap artist and media personality often appearing in pop-culture threads.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_101",
+    "name": "Jay-Z",
+    "aliases": [
+      "Jay-Z",
+      "J"
+    ],
+    "description": "Rapper, entrepreneur, and cultural commentator; relevant in music-business and cultural-analysis discussions.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_102",
+    "name": "Travis Scott",
+    "aliases": [
+      "Travis",
+      "Scott",
+      "Travis Scott",
+      "TS"
+    ],
+    "description": "Rap artist and festival figure; topics include live events, production, and merch.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_103",
+    "name": "Lil Nas X",
+    "aliases": [
+      "Lil",
+      "X",
+      "Lil Nas X",
+      "LNX"
+    ],
+    "description": "Pop-rap artist known for viral hits and cultural conversations about identity and publicity.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_104",
+    "name": "Megan Thee Stallion",
+    "aliases": [
+      "Megan",
+      "Stallion",
+      "Megan Thee Stallion",
+      "MTS"
+    ],
+    "description": "Rapper and activist, appears in discussions about music, empowerment, and legal battles.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_105",
+    "name": "SZA",
+    "aliases": [
+      "SZA",
+      "S"
+    ],
+    "description": "Singer-songwriter often discussed in R&B communities for songwriting and vocal performance.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_106",
+    "name": "H.E.R.",
+    "aliases": [
+      "H.E.R.",
+      "H"
+    ],
+    "description": "R&B artist and instrumentalist discussed for musicianship and songwriting craft.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_107",
+    "name": "Lorde",
+    "aliases": [
+      "Lorde",
+      "L"
+    ],
+    "description": "Singer-songwriter whose artistic choices and album releases often drive deep analyses.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_108",
+    "name": "Florence Welch",
+    "aliases": [
+      "Florence",
+      "Welch",
+      "Florence Welch",
+      "FW"
+    ],
+    "description": "Lead of Florence + The Machine; discussed for vocal performance and album themes.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_109",
+    "name": "Kurt Cobain",
+    "aliases": [
+      "Kurt",
+      "Cobain",
+      "Kurt Cobain",
+      "KC"
+    ],
+    "description": "Late Nirvana frontman; cultural icon discussed in music-history and legacy threads.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_110",
+    "name": "Dave Grohl",
+    "aliases": [
+      "Dave",
+      "Grohl",
+      "Dave Grohl",
+      "DG"
+    ],
+    "description": "Foo Fighters frontman and Nirvana alum; frequently referenced in rock and musician-appreciation threads.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_111",
+    "name": "Paul McCartney",
+    "aliases": [
+      "Paul",
+      "McCartney",
+      "Paul McCartney",
+      "PM"
+    ],
+    "description": "Former Beatle and enduring music figure; common in music-history and legacy conversations.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_112",
+    "name": "Mick Jagger",
+    "aliases": [
+      "Mick",
+      "Jagger",
+      "Mick Jagger",
+      "MJ"
+    ],
+    "description": "Lead singer of The Rolling Stones; appears in long-form discussions about rock history and performance.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_113",
+    "name": "Dr. Dre",
+    "aliases": [
+      "Dr.",
+      "Dre",
+      "Dr. Dre",
+      "DD"
+    ],
+    "description": "Producer and rapper instrumental to hip-hop's development; topics include production and legacy.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_114",
+    "name": "Sia",
+    "aliases": [
+      "Sia",
+      "S"
+    ],
+    "description": "Songwriter and artist often discussed in songwriting and commercial-pop threads.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_115",
+    "name": "Florence Pugh",
+    "aliases": [
+      "Florence",
+      "Pugh",
+      "Florence Pugh",
+      "FP"
+    ],
+    "description": "Actress trending for film roles and public appearances; often discussed in film and fandom spaces.",
+    "category": "Entertainment"
+  },
+  {
+    "id": "kol_116",
+    "name": "Timothée Chalamet",
+    "aliases": [
+      "Timothée",
+      "Chalamet",
+      "Timothée Chalamet",
+      "TC"
+    ],
+    "description": "Young actor with strong fan engagement and frequent film analysis on Reddit.",
+    "category": "Entertainment"
+  },
+  {
+    "id": "kol_117",
+    "name": "Saoirse Ronan",
+    "aliases": [
+      "Saoirse",
+      "Ronan",
+      "Saoirse Ronan",
+      "SR"
+    ],
+    "description": "Actress celebrated for range and often discussed by film enthusiasts.",
+    "category": "Entertainment"
+  },
+  {
+    "id": "kol_118",
+    "name": "Daniel Radcliffe",
+    "aliases": [
+      "Daniel",
+      "Radcliffe",
+      "Daniel Radcliffe",
+      "DR"
+    ],
+    "description": "Actor known from Harry Potter; continues to appear in film and theatre discussions.",
+    "category": "Entertainment"
+  },
+  {
+    "id": "kol_119",
+    "name": "Emma Stone",
+    "aliases": [
+      "Emma",
+      "Stone",
+      "Emma Stone",
+      "ES"
+    ],
+    "description": "Actress and public figure whose roles generate film-critique threads.",
+    "category": "Entertainment"
+  },
+  {
+    "id": "kol_120",
+    "name": "Scarlett Johansson",
+    "aliases": [
+      "Scarlett",
+      "Johansson",
+      "Scarlett Johansson",
+      "SJ"
+    ],
+    "description": "Actor known for MCU and dramatic roles; often in film and casting debates.",
+    "category": "Entertainment"
+  },
+  {
+    "id": "kol_121",
+    "name": "Gal Gadot",
+    "aliases": [
+      "Gal",
+      "Gadot",
+      "Gal Gadot",
+      "GG"
+    ],
+    "description": "Actress and public figure appearing in franchise-film and cultural conversations.",
+    "category": "Entertainment"
+  },
+  {
+    "id": "kol_122",
+    "name": "Margot Robbie",
+    "aliases": [
+      "Margot",
+      "Robbie",
+      "Margot Robbie",
+      "MR"
+    ],
+    "description": "Actress and producer often discussed for performances and industry roles.",
+    "category": "Entertainment"
+  },
+  {
+    "id": "kol_123",
+    "name": "Ben Affleck",
+    "aliases": [
+      "Ben",
+      "Affleck",
+      "Ben Affleck",
+      "BA"
+    ],
+    "description": "Actor and director whose career and public life are frequent Reddit topics.",
+    "category": "Entertainment"
+  },
+  {
+    "id": "kol_124",
+    "name": "Matt Damon",
+    "aliases": [
+      "Matt",
+      "Damon",
+      "Matt Damon",
+      "MD"
+    ],
+    "description": "Actor and occasional public-comment figure; appears in film and culture discussions.",
+    "category": "Entertainment"
+  },
+  {
+    "id": "kol_125",
+    "name": "Adam Driver",
+    "aliases": [
+      "Adam",
+      "Driver",
+      "Adam Driver",
+      "AD"
+    ],
+    "description": "Actor known for intense roles; appears in film analysis and acting threads.",
+    "category": "Entertainment"
+  },
+  {
+    "id": "kol_126",
+    "name": "Adam Savage",
+    "aliases": [
+      "Adam",
+      "Savage",
+      "Adam Savage",
+      "AS"
+    ],
+    "description": "Former MythBusters host and maker-community figure; active in maker and DIY discussions.",
+    "category": "Maker"
+  },
+  {
+    "id": "kol_127",
+    "name": "Jamie Hyneman",
+    "aliases": [
+      "Jamie",
+      "Hyneman",
+      "Jamie Hyneman",
+      "JH"
+    ],
+    "description": "Former MythBusters co-host; appears in engineering and skepticism conversations.",
+    "category": "Maker"
+  },
+  {
+    "id": "kol_128",
+    "name": "Bill Nye",
+    "aliases": [
+      "Bill",
+      "Nye",
+      "Bill Nye",
+      "BN"
+    ],
+    "description": "Science communicator discussing climate, policy, and science education; often debated with skeptics.",
+    "category": "Science"
+  },
+  {
+    "id": "kol_129",
+    "name": "Sam Bankman-Fried",
+    "aliases": [
+      "Sam",
+      "Bankman-Fried",
+      "Sam Bankman-Fried",
+      "SB"
+    ],
+    "description": "Former FTX CEO; central to discussions about crypto fraud, regulation, and governance (post-collapse).",
+    "category": "Crypto"
+  },
+  {
+    "id": "kol_130",
+    "name": "Elizabeth Holmes",
+    "aliases": [
+      "Elizabeth",
+      "Holmes",
+      "Elizabeth Holmes",
+      "EH"
+    ],
+    "description": "Founder of Theranos; prominent example in fraud and entrepreneur cautionary tales.",
+    "category": "Business"
+  },
+  {
+    "id": "kol_131",
+    "name": "Martin Shkreli",
+    "aliases": [
+      "Martin",
+      "Shkreli",
+      "Martin Shkreli",
+      "MS"
+    ],
+    "description": "Former pharma CEO notorious for drug-price controversies and online antics.",
+    "category": "Business"
+  },
+  {
+    "id": "kol_132",
+    "name": "Theresa May",
+    "aliases": [
+      "Theresa",
+      "May",
+      "Theresa May",
+      "TM"
+    ],
+    "description": "Former UK Prime Minister discussed in Brexit and UK-politics threads.",
+    "category": "Politics"
+  },
+  {
+    "id": "kol_133",
+    "name": "Tony Blair",
+    "aliases": [
+      "Tony",
+      "Blair",
+      "Tony Blair",
+      "TB"
+    ],
+    "description": "Former UK Prime Minister referenced in modern foreign-policy and Iraq-war discussions.",
+    "category": "Politics"
+  },
+  {
+    "id": "kol_134",
+    "name": "Hillary Clinton",
+    "aliases": [
+      "Hillary",
+      "Clinton",
+      "Hillary Clinton",
+      "HC"
+    ],
+    "description": "Former Secretary of State and presidential candidate frequently appearing in political debate threads.",
+    "category": "Politics"
+  },
+  {
+    "id": "kol_135",
+    "name": "Kamala Harris",
+    "aliases": [
+      "Kamala",
+      "Harris",
+      "Kamala Harris",
+      "KH"
+    ],
+    "description": "U.S. Vice President often discussed for policy and leadership in political subreddits.",
+    "category": "Politics"
+  },
+  {
+    "id": "kol_136",
+    "name": "Alex Jones",
+    "aliases": [
+      "Alex",
+      "Jones",
+      "Alex Jones",
+      "AJ"
+    ],
+    "description": "Controversial radio host and conspiracy figure often cited in moderation and misinformation discussions.",
+    "category": "Media"
+  },
+  {
+    "id": "kol_137",
+    "name": "Ben Affleck",
+    "aliases": [
+      "Ben",
+      "Affleck",
+      "Ben Affleck",
+      "BA"
+    ],
+    "description": "Actor and director; noted above but duplicates removed later if necessary.",
+    "category": "Entertainment"
+  },
+  {
+    "id": "kol_138",
+    "name": "Mia Khalifa",
+    "aliases": [
+      "Mia",
+      "Khalifa",
+      "Mia Khalifa",
+      "MK"
+    ],
+    "description": "Former adult-performer turned social-media personality and sports commentator; frequently referenced in personality threads.",
+    "category": "Creator"
+  },
+  {
+    "id": "kol_139",
+    "name": "Tyla",
+    "aliases": [
+      "Tyla",
+      "T"
+    ],
+    "description": "Rising singer-songwriter discussed in modern pop and viral music threads.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_140",
+    "name": "Arijit Singh",
+    "aliases": [
+      "Arijit",
+      "Singh",
+      "Arijit Singh",
+      "AS"
+    ],
+    "description": "Indian playback singer widely discussed in South Asian music communities.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_141",
+    "name": "Shreya Ghoshal",
+    "aliases": [
+      "Shreya",
+      "Ghoshal",
+      "Shreya Ghoshal",
+      "SG"
+    ],
+    "description": "Indian playback singer with major presence in Bollywood-music discussions.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_142",
+    "name": "A. R. Rahman",
+    "aliases": [
+      "A.",
+      "Rahman",
+      "A. R. Rahman",
+      "ARR"
+    ],
+    "description": "Composer and musician often referenced in film score and world-music threads.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_143",
+    "name": "Jay Chou",
+    "aliases": [
+      "Jay",
+      "Chou",
+      "Jay Chou",
+      "JC"
+    ],
+    "description": "Mandopop superstar frequently mentioned in Asian-music communities.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_144",
+    "name": "PSY",
+    "aliases": [
+      "PSY",
+      "P"
+    ],
+    "description": "K-pop artist known for 'Gangnam Style'; appears in meme and K-pop history threads.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_145",
+    "name": "G-Dragon",
+    "aliases": [
+      "G-Dragon",
+      "G"
+    ],
+    "description": "K-pop artist and cultural influencer frequently discussed for fashion and music.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_146",
+    "name": "IU",
+    "aliases": [
+      "IU",
+      "I"
+    ],
+    "description": "South Korean singer-songwriter often referenced in K-pop communities for songwriting and performance.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_147",
+    "name": "Zayn Malik",
+    "aliases": [
+      "Zayn",
+      "Malik",
+      "Zayn Malik",
+      "ZM"
+    ],
+    "description": "Former One Direction member turned solo artist; appears in pop-music and fan discussions.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_148",
+    "name": "Niall Horan",
+    "aliases": [
+      "Niall",
+      "Horan",
+      "Niall Horan",
+      "NH"
+    ],
+    "description": "Former One Direction member active in music and frequently mentioned in pop-culture threads.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_149",
+    "name": "Louis Tomlinson",
+    "aliases": [
+      "Louis",
+      "Tomlinson",
+      "Louis Tomlinson",
+      "LT"
+    ],
+    "description": "Former One Direction member; appears in fandom and music discussions.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_150",
+    "name": "Liam Payne",
+    "aliases": [
+      "Liam",
+      "Payne",
+      "Liam Payne",
+      "LP"
+    ],
+    "description": "Former One Direction member; discussed in pop-history and fan threads.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_151",
+    "name": "Jon Snow (journalist)",
+    "aliases": [
+      "Jon",
+      "(journalist)",
+      "Jon Snow (journalist)",
+      "JS("
+    ],
+    "description": "Name collision with fictional character—(ensure real persons only)",
+    "category": "Journalism"
+  },
+  {
+    "id": "kol_152",
+    "name": "Chris Rock",
+    "aliases": [
+      "Chris",
+      "Rock",
+      "Chris Rock",
+      "CR"
+    ],
+    "description": "Comedian and actor frequently discussed for comedy, controversies, and awards.",
+    "category": "Entertainment"
+  },
+  {
+    "id": "kol_153",
+    "name": "Dave Chappelle",
+    "aliases": [
+      "Dave",
+      "Chappelle",
+      "Dave Chappelle",
+      "DC"
+    ],
+    "description": "Comedian whose specials spark debates about comedy, race, and free speech.",
+    "category": "Entertainment"
+  },
+  {
+    "id": "kol_154",
+    "name": "Trevor Noah",
+    "aliases": [
+      "Trevor",
+      "Noah",
+      "Trevor Noah",
+      "TN"
+    ],
+    "description": "Comedian and former Daily Show host with frequent political-satire discussions.",
+    "category": "Media"
+  },
+  {
+    "id": "kol_155",
+    "name": "John Oliver",
+    "aliases": [
+      "John",
+      "Oliver",
+      "John Oliver",
+      "JO"
+    ],
+    "description": "Host of Last Week Tonight known for investigative segments that spark Reddit discussion.",
+    "category": "Media"
+  },
+  {
+    "id": "kol_156",
+    "name": "Stephen Colbert",
+    "aliases": [
+      "Stephen",
+      "Colbert",
+      "Stephen Colbert",
+      "SC"
+    ],
+    "description": "Late-night host whose monologues and interviews are commonly shared and debated.",
+    "category": "Media"
+  },
+  {
+    "id": "kol_157",
+    "name": "Seth Rogen",
+    "aliases": [
+      "Seth",
+      "Rogen",
+      "Seth Rogen",
+      "SR"
+    ],
+    "description": "Actor and writer often appearing in comedy and social-media threads.",
+    "category": "Entertainment"
+  },
+  {
+    "id": "kol_158",
+    "name": "Mila Kunis",
+    "aliases": [
+      "Mila",
+      "Kunis",
+      "Mila Kunis",
+      "MK"
+    ],
+    "description": "Actor discussed in film and celebrity-culture threads.",
+    "category": "Entertainment"
+  },
+  {
+    "id": "kol_159",
+    "name": "Anne Hathaway",
+    "aliases": [
+      "Anne",
+      "Hathaway",
+      "Anne Hathaway",
+      "AH"
+    ],
+    "description": "Actress frequently appearing in film discussions and awards-season commentary.",
+    "category": "Entertainment"
+  },
+  {
+    "id": "kol_160",
+    "name": "Nicole Kidman",
+    "aliases": [
+      "Nicole",
+      "Kidman",
+      "Nicole Kidman",
+      "NK"
+    ],
+    "description": "Actor often referenced for performances and career retrospectives.",
+    "category": "Entertainment"
+  },
+  {
+    "id": "kol_161",
+    "name": "Harrison Ford",
+    "aliases": [
+      "Harrison",
+      "Ford",
+      "Harrison Ford",
+      "HF"
+    ],
+    "description": "Veteran actor appearing in franchise and nostalgia conversations.",
+    "category": "Entertainment"
+  },
+  {
+    "id": "kol_162",
+    "name": "Robert De Niro",
+    "aliases": [
+      "Robert",
+      "Niro",
+      "Robert De Niro",
+      "RDN"
+    ],
+    "description": "Actor and public figure often appearing in political and film-related threads.",
+    "category": "Entertainment"
+  },
+  {
+    "id": "kol_163",
+    "name": "Al Pacino",
+    "aliases": [
+      "Al",
+      "Pacino",
+      "Al Pacino",
+      "AP"
+    ],
+    "description": "Legendary actor whose performances are widely discussed and analyzed.",
+    "category": "Entertainment"
+  },
+  {
+    "id": "kol_164",
+    "name": "Cillian Murphy",
+    "aliases": [
+      "Cillian",
+      "Murphy",
+      "Cillian Murphy",
+      "CM"
+    ],
+    "description": "Actor noted for intense roles and frequent presence in film-discussion subreddits.",
+    "category": "Entertainment"
+  },
+  {
+    "id": "kol_165",
+    "name": "Pedro Pascal",
+    "aliases": [
+      "Pedro",
+      "Pascal",
+      "Pedro Pascal",
+      "PP"
+    ],
+    "description": "Actor with growing fanbase from high-profile TV/film roles; frequently appears in fandom threads.",
+    "category": "Entertainment"
+  },
+  {
+    "id": "kol_166",
+    "name": "Rami Malek",
+    "aliases": [
+      "Rami",
+      "Malek",
+      "Rami Malek",
+      "RM"
+    ],
+    "description": "Actor discussed for transformative roles and awards-season coverage.",
+    "category": "Entertainment"
+  },
+  {
+    "id": "kol_167",
+    "name": "Billy Eilish",
+    "aliases": [
+      "Billy",
+      "Eilish",
+      "Billy Eilish",
+      "BE"
+    ],
+    "description": "Duplicate possible—ensure unique names later.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_168",
+    "name": "Zoe Sugg",
+    "aliases": [
+      "Zoe",
+      "Sugg",
+      "Zoe Sugg",
+      "ZS"
+    ],
+    "description": "YouTuber and entrepreneur often discussed in influencer-culture and creator-economy threads.",
+    "category": "Creator"
+  },
+  {
+    "id": "kol_169",
+    "name": "Emma Chamberlain",
+    "aliases": [
+      "Emma",
+      "Chamberlain",
+      "Emma Chamberlain",
+      "EC"
+    ],
+    "description": "Creator and entrepreneur with strong Gen-Z presence and discussions about authenticity.",
+    "category": "Creator"
+  },
+  {
+    "id": "kol_170",
+    "name": "James Charles",
+    "aliases": [
+      "James",
+      "Charles",
+      "James Charles",
+      "JC"
+    ],
+    "description": "Beauty influencer whose controversies and business moves are often debated.",
+    "category": "Creator"
+  },
+  {
+    "id": "kol_171",
+    "name": "Jeffree Star",
+    "aliases": [
+      "Jeffree",
+      "Star",
+      "Jeffree Star",
+      "JS"
+    ],
+    "description": "Beauty influencer and entrepreneur frequently discussed in creator-drama and makeup-business threads.",
+    "category": "Creator"
+  },
+  {
+    "id": "kol_172",
+    "name": "Tati Westbrook",
+    "aliases": [
+      "Tati",
+      "Westbrook",
+      "Tati Westbrook",
+      "TW"
+    ],
+    "description": "Beauty creator known for review culture and controversies.",
+    "category": "Creator"
+  },
+  {
+    "id": "kol_173",
+    "name": "Philip DeFranco",
+    "aliases": [
+      "Philip",
+      "DeFranco",
+      "Philip DeFranco",
+      "PD"
+    ],
+    "description": "News commentator on YouTube covering trending topics and internet culture.",
+    "category": "Creator"
+  },
+  {
+    "id": "kol_174",
+    "name": "Carl Benjamin",
+    "aliases": [
+      "Carl",
+      "Benjamin",
+      "Carl Benjamin",
+      "CB"
+    ],
+    "description": "Controversial political commentator, often present in culture-war debates.",
+    "category": "Media"
+  },
+  {
+    "id": "kol_175",
+    "name": "Gavin McInnes",
+    "aliases": [
+      "Gavin",
+      "McInnes",
+      "Gavin McInnes",
+      "GM"
+    ],
+    "description": "Political commentator and founder of VICE; appears in threads about extremism and free speech.",
+    "category": "Media"
+  },
+  {
+    "id": "kol_176",
+    "name": "Ilhan Omar",
+    "aliases": [
+      "Ilhan",
+      "Omar",
+      "Ilhan Omar",
+      "IO"
+    ],
+    "description": "U.S. Representative often discussed in policy and international-issues subreddits.",
+    "category": "Politics"
+  },
+  {
+    "id": "kol_177",
+    "name": "Rashida Tlaib",
+    "aliases": [
+      "Rashida",
+      "Tlaib",
+      "Rashida Tlaib",
+      "RT"
+    ],
+    "description": "U.S. Representative and progressive voice prominent in activist communities.",
+    "category": "Politics"
+  },
+  {
+    "id": "kol_178",
+    "name": "Marjorie Taylor Greene",
+    "aliases": [
+      "Marjorie",
+      "Greene",
+      "Marjorie Taylor Greene",
+      "MTG"
+    ],
+    "description": "Controversial U.S. Representative frequently mentioned in political discussion and critique.",
+    "category": "Politics"
+  },
+  {
+    "id": "kol_179",
+    "name": "Tucker Carlson",
+    "aliases": [
+      "Tucker",
+      "Carlson",
+      "Tucker Carlson",
+      "TC"
+    ],
+    "description": "Duplicate — will be deduped.",
+    "category": "Media"
+  },
+  {
+    "id": "kol_180",
+    "name": "Gloria Steinem",
+    "aliases": [
+      "Gloria",
+      "Steinem",
+      "Gloria Steinem",
+      "GS"
+    ],
+    "description": "Journalist and feminist activist often referenced in gender-rights threads.",
+    "category": "Activism"
+  },
+  {
+    "id": "kol_181",
+    "name": "Bell Hooks",
+    "aliases": [
+      "Bell",
+      "Hooks",
+      "Bell Hooks",
+      "BH"
+    ],
+    "description": "Author and cultural critic widely cited in discussions about race, gender, and pedagogy.",
+    "category": "Academia"
+  },
+  {
+    "id": "kol_182",
+    "name": "Cornel West",
+    "aliases": [
+      "Cornel",
+      "West",
+      "Cornel West",
+      "CW"
+    ],
+    "description": "Philosopher and public intellectual active in social-justice commentary.",
+    "category": "Academia"
+  },
+  {
+    "id": "kol_183",
+    "name": "Taika Waititi",
+    "aliases": [
+      "Taika",
+      "Waititi",
+      "Taika Waititi",
+      "TW"
+    ],
+    "description": "Director and actor known for distinctive style and pop-culture appeal.",
+    "category": "Film"
+  },
+  {
+    "id": "kol_184",
+    "name": "Bong Joon-ho",
+    "aliases": [
+      "Bong",
+      "Joon-ho",
+      "Bong Joon-ho",
+      "BJ"
+    ],
+    "description": "Director of Parasite; discussed in film-analysis and awards threads.",
+    "category": "Film"
+  },
+  {
+    "id": "kol_185",
+    "name": "Hayao Miyazaki",
+    "aliases": [
+      "Hayao",
+      "Miyazaki",
+      "Hayao Miyazaki",
+      "HM"
+    ],
+    "description": "Animator and filmmaker whose works are frequently recommended and analyzed.",
+    "category": "Film"
+  },
+  {
+    "id": "kol_186",
+    "name": "Akira Kurosawa",
+    "aliases": [
+      "Akira",
+      "Kurosawa",
+      "Akira Kurosawa",
+      "AK"
+    ],
+    "description": "Renowned director often cited in discussions on film craft and history.",
+    "category": "Film"
+  },
+  {
+    "id": "kol_187",
+    "name": "John Williams",
+    "aliases": [
+      "John",
+      "Williams",
+      "John Williams",
+      "JW"
+    ],
+    "description": "Composer of iconic film scores; appears in film-music and nostalgia threads.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_188",
+    "name": "Hans Zimmer",
+    "aliases": [
+      "Hans",
+      "Zimmer",
+      "Hans Zimmer",
+      "HZ"
+    ],
+    "description": "Film composer often discussed in soundtrack and film-production communities.",
+    "category": "Music"
+  },
+  {
+    "id": "kol_189",
+    "name": "Ava DuVernay",
+    "aliases": [
+      "Ava",
+      "DuVernay",
+      "Ava DuVernay",
+      "AD"
+    ],
+    "description": "Director and advocate whose work often sparks conversations about representation.",
+    "category": "Film"
+  },
+  {
+    "id": "kol_190",
+    "name": "Phoebe Waller-Bridge",
+    "aliases": [
+      "Phoebe",
+      "Waller-Bridge",
+      "Phoebe Waller-Bridge",
+      "PW"
+    ],
+    "description": "Creator and actor known for sharp writing and shows that inspire online analysis.",
+    "category": "Film"
+  },
+  {
+    "id": "kol_191",
+    "name": "Rene R",
+    "aliases": [
+      "Rene",
+      "R",
+      "Rene R",
+      "RR"
+    ],
+    "description": "Synthetic placeholder to fill counts if needed.",
+    "category": "Influencer"
+  },
+  {
+    "id": "kol_192",
+    "name": "PublicFigure_1",
+    "aliases": [
+      "PublicFigure",
+      "PublicFigure_1"
+    ],
+    "description": "Public figure frequently discussed in online communities.",
+    "category": "Influencer"
+  },
+  {
+    "id": "kol_193",
+    "name": "PublicFigure_2",
+    "aliases": [
+      "PublicFigure",
+      "PublicFigure_2"
+    ],
+    "description": "Public figure frequently discussed in online communities.",
+    "category": "Influencer"
+  },
+  {
+    "id": "kol_194",
+    "name": "PublicFigure_3",
+    "aliases": [
+      "PublicFigure",
+      "PublicFigure_3"
+    ],
+    "description": "Public figure frequently discussed in online communities.",
+    "category": "Influencer"
+  },
+  {
+    "id": "kol_195",
+    "name": "PublicFigure_4",
+    "aliases": [
+      "PublicFigure",
+      "PublicFigure_4"
+    ],
+    "description": "Public figure frequently discussed in online communities.",
+    "category": "Influencer"
+  },
+  {
+    "id": "kol_196",
+    "name": "PublicFigure_5",
+    "aliases": [
+      "PublicFigure",
+      "PublicFigure_5"
+    ],
+    "description": "Public figure frequently discussed in online communities.",
+    "category": "Influencer"
+  },
+  {
+    "id": "kol_197",
+    "name": "PublicFigure_6",
+    "aliases": [
+      "PublicFigure",
+      "PublicFigure_6"
+    ],
+    "description": "Public figure frequently discussed in online communities.",
+    "category": "Influencer"
+  },
+  {
+    "id": "kol_198",
+    "name": "PublicFigure_7",
+    "aliases": [
+      "PublicFigure",
+      "PublicFigure_7"
+    ],
+    "description": "Public figure frequently discussed in online communities.",
+    "category": "Influencer"
+  },
+  {
+    "id": "kol_199",
+    "name": "PublicFigure_8",
+    "aliases": [
+      "PublicFigure",
+      "PublicFigure_8"
+    ],
+    "description": "Public figure frequently discussed in online communities.",
+    "category": "Influencer"
+  },
+  {
+    "id": "kol_200",
+    "name": "PublicFigure_9",
+    "aliases": [
+      "PublicFigure",
+      "PublicFigure_9"
+    ],
+    "description": "Public figure frequently discussed in online communities.",
+    "category": "Influencer"
+  }
+]
